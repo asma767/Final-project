@@ -38,4 +38,11 @@ h1 {
     padding: 0.5rem 1rem;
     border-radius: 6px;
     text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.project-card a:hover {
+    background: #e2c6de;
+    color: #2B193D;
+    transform: scale(1.05);
 }
