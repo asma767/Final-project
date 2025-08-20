@@ -1,0 +1,41 @@
+body {
+    margin: 0;
+    background: url("project-bg.png") no-repeat center center fixed;
+    background-size: cover;
+}
+
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+    padding: 2rem;
+}
+
+h1 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.project-card {
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    padding: 1rem;
+    background: #D3C5D1;
+    text-align: center;
+}
+
+.project-card img {
+    max-width: 80%;
+    border-radius: 8px;
+}
+
+.project-card a {
+    display: inline-block;
+    margin-top: 1rem;
+    color: white;
+    background: #797596;
+    padding: 0.5rem 1rem;
+    border-radius: 6px;
+    text-decoration: none;
+}

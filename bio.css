@@ -1,0 +1,61 @@
+body {
+    margin: 0;
+    background: url("bio-bg.png") no-repeat center center fixed;
+    background-size: cover;
+}
+
+.bio-grid {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+    padding: 2rem;
+    text-align: center;
+}
+
+.bio-grid>.profile {
+    grid-column: 1fr;
+}
+
+.bio-grid>section {
+    grid-column: 2;
+}
+
+.intro p {
+    line-height: 1.6;
+    margin-bottom: 1rem;
+}
+
+
+.profile {
+
+    background: #D3C5D1;
+    padding: 1rem;
+    border-radius: 12px;
+    text-align: center;
+
+}
+
+.profile img {
+    max-width: 220px;
+    height: auto;
+    border-radius: 12px;
+    margin-bottom: 1rem;
+}
+
+.profile ul {
+    list-style: none;
+    padding: 0;
+}
+
+@media (max-width: 768px) {
+    .bio-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .bio-grid .profile,
+    .bio-grid section {
+        grid-column: auto;
+        text-align: center;
+    }
+}
